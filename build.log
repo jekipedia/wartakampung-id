@@ -1,0 +1,171 @@
+2026-12-19T08:14:30.719Z LOG [testBuild] start type=news web-name=wartakampung.id web-type=news
+2026-12-19T08:14:30.724Z LOG [build] start id=wartakampung-id model=blog provider=random
+2026-12-19T08:14:30.938Z LOG [build] ai ring=random>gemini>deepseek action=AGENT_ROTATION
+2026-12-19T08:15:21.152Z LOGGER [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":50161,"promptChars":5851,"chars":6997}
+{
+  "contentSchema": 3,
+  "site": {
+    "tagline": "Cerita, kabar, dan agenda kampung yang ditulis warga untuk warga.",
+    "seo": {
+      "title": "Warta Kampung",
+      "description": "Warta Kampung menyajikan berita lokal: kegiatan warga, pengumuman resmi, dan agenda desa. Dikelola warga untuk warga.",
+      "keywords": ["berita kampung", "info desa", "kegiatan warga", "pengumuman desa", "agenda kampung"]
+    }
+  },
+  "pages": {
+    "home": {
+      "div#hero": [
+        {
+          "title": "Suara Kampung, Kabar untuk Semua",
+          "description": "Warta Kampung merangkum kegiatan warga, pengumuman resmi, dan agenda desa dalam satu tempat yang mudah diakses siapa saja.",
+          "imageUrl": ""
+        }
+      ],
+      "div#benefits": [
+        {
+          "title": "Kabar Kegiatan Terbaru",
+          "desc": "Liputan singkat dan hangat tentang kerja bakti, rapat warga, hingga acara kampung lainnya.",
+          "image": ""
+        },
+        {
+          "title": "Pengumuman Resmi",
+          "desc": "Informasi penting dari pengurus kampung disampaikan dengan jelas, tanpa kabar simpang siur.",
+          "image": ""
+        },
+        {
+          "title": "Agenda Desa",
+          "desc": "Jadwal posyandu, bazar, dan pertemuan warga hadir lebih awal supaya tidak ada yang terlewat.",
+          "image": ""
+        },
+        {
+          "title": "Ditulis oleh Warga",
+          "desc": "Setiap tulisan disiapkan warga sendiri, sehingga lebih dekat dan sesuai keadaan di lapangan.",
+          "image": ""
+        }
+      ],
+      "div#about": [
+        {
+          "title": "Rumah Berita untuk Warga",
+          "description": "Warta Kampung dikelola secara mandiri oleh warga yang peduli pada informasi lingkungan sekitar. Kami percaya kabar yang rapi dan mudah dibaca membuat kampung lebih terhubung.",
+          "imageUrl": ""
+        }
+      ],
+      "div#cta": [
+        {
+          "title": "Punya Kabar atau Acara Kampung?",
+          "description": "Kirimkan informasi, foto kegiatan, atau jadwal acara ke redaksi kami. Kami bantu merapikan dan menayangkannya untuk warga.",
+          "imageUrl": ""
+        }
+      ]
+    },
+    "posts": {
+      "div#intro": [
+        {
+          "title": "Blog Warta Kampung",
+          "description": "Kumpulan tulisan seputar kegiatan, pengumuman, dan agenda kampung yang disusun redaksi bersama warga.",
+          "imageUrl": ""
+        }
+      ],
+      "div#posts": [
+        {
+          "title": "Kerja Bakti Bersama Membersihkan Saluran Air",
+          "description": "Puluhan warga turun ke jalan sejak pagi membersihkan saluran yang tersumbat agar lingkungan siap menghadapi musim hujan.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Posyandu Balita Kembali Digelar Bulan Ini",
+          "description": "Orang tua diajak datang membawa buku kesehatan anak untuk pemeriksaan rutin, penimbangan, dan penyuluhan gizi.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Pendaftaran Bibit Tanaman untuk Warga Dibuka",
+          "description": "Warga yang ingin menanam di pekarangan dapat mendaftarkan diri ke pengurus untuk mendapatkan bibit secara gratis.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Pasar Murah dan Bazar Kampung Akhir Bulan",
+          "description": "Ajak keluarga datang ke lapangan kampung untuk berbelanja kebutuhan pokok, jajan, dan menikmati hiburan warga.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Jadwal Ronda dan Pembagian Wilayah Baru",
+          "description": "Pengurus kampung merapikan kembali jadwal ronda dan pembagian wilayah agar keamanan lingkungan lebih tertata.",
+          "imageUrl": ""
+        }
+      ]
+    },
+    "post": {
+      "div#intro": [
+        {
+          "title": "Berita Warga",
+          "description": "Setiap tulisan di Warta Kampung dibuat singkat, jelas, dan berdasarkan informasi langsung dari warga atau pengurus kampung.",
+          "imageUrl": ""
+        }
+      ],
+      "div#post": [
+        {
+          "title": "Kerja Bakti Bersama Membersihkan Saluran Air",
+          "description": "Pada Minggu pagi, warga berkumpul di lapangan kampung membawa cangkul, sapu, dan karung. Fokus kegiatan kali ini adalah saluran air di sepanjang jalan utama yang sudah lama tertutup lumpur dan sampah plastik.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Antusiasme dari Semua Kalangan",
+          "description": "Bapak-bapak, ibu-ibu, hingga pemuda ikut bergiliran, sementara warga yang tidak sempat turun menyumbang air minum dan camilan. Semangat ini yang membuat pekerjaan terasa ringan dan cepat selesai.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Rencana Tindak Lanjut",
+          "description": "Pengurus mengingatkan warga untuk tidak membuang sampah ke saluran air dan berencana memasang jadwal pembersihan rutin setiap bulan agar hasilnya terjaga.",
+          "imageUrl": ""
+        }
+      ]
+    },
+    "about": {
+      "div#intro": [
+        {
+          "title": "Tentang Warta Kampung",
+          "description": "Warta Kampung adalah blog berita kecil milik warga, dikelola oleh Siti Rahayu bersama warga lain yang membantu mencari, menulis, dan merapikan kabar kampung.",
+          "imageUrl": ""
+        }
+      ],
+      "div#story": [
+        {
+          "title": "Berawal dari Info yang Terserak",
+          "description": "Kabar kampung dulu berpindah dari mulut ke mulut dan grup percakapan, sehingga sering terlewat. Warta Kampung hadir untuk merapikan semua itu dalam satu halaman.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Ditulis Bersama Warga",
+          "description": "Redaksi kami terbuka bagi warga yang ingin berkirim cerita, foto kegiatan, atau kabar duka dan syukuran. Laporan warga akan disunting ringan sebelum ditayangkan.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Dari Kampung, untuk Kampung",
+          "description": "Kami percaya informasi yang rapi membuat warga lebih mudah bergotong royong, saling membantu, dan ikut menjaga lingkungan tetap aman dan nyaman.",
+          "imageUrl": ""
+        },
+        {
+          "title": "Hubungi Redaksi",
+          "description": "Saran, kritik, atau kiriman kabar dapat disampaikan melalui surel redaksi@wartakampung.id atau berkunjung ke Jl. Melati No. 3.",
+          "imageUrl": ""
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Tahun berdiri, lokasi kota/kecamatan, dan nama-nama pribadi selain Siti Rahayu tidak disebutkan, jadi tidak dicantumkan.",
+    "Semua field gambar dibiarkan kosong karena tidak ada sumber foto resmi yang dapat dipastikan.",
+    "daftar div#posts berisi contoh artikel; daftar div#post di halaman post berisi contoh isi artikel (subjudul dan paragraf), bisa disesuaikan dengan data blog sebenarnya.",
+    "Kode wilayah (12, 171, 2037, 27380) belum diterjemahkan menjadi nama kota/kecamatan/kelurahan agar tidak salah sebut; alamat ditampilkan sebagai Jl. Melati No. 3."
+  ]
+}
+2026-12-19T08:15:21.153Z LOG [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":50161,"promptChars":5851,"chars":6997}
+2026-12-19T08:15:21.343Z LOG [build] ai ok agent=random attempts=1 pages=4
+2026-12-19T08:15:21.347Z LOG [build] cms tables ok: content(4), homepage(12), posts(2)
+2026-12-19T08:15:22.287Z LOG [site] seed start tables=content,homepage,posts
+2026-12-19T08:15:50.022Z LOG [site] seed ok tables=content(4),homepage(12),posts(2)
+2026-12-19T08:16:07.260Z LOG [build] site ok sheet=1pz1RpvMgNVuy9ApMtq8x63R3tFEl-GhoYCaIyPjhZn4 checked=3
+2026-12-19T08:16:07.380Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=animations,article,carousel,core,http-service,menu,router,section,theme
+2026-12-19T08:16:19.003Z LOG [testBuild] partial: Preset "wartakampung-id" selesai dirajut (1 panggilan model, 4 halaman).
+2026-12-19T08:16:19.005Z LOG [testBuild] sheet={"title":"wartakampung-id","url":"https://docs.google.com/spreadsheets/d/1pz1RpvMgNVuy9ApMtq8x63R3tFEl-GhoYCaIyPjhZn4/edit"} repo={"title":"jekipedia/wartakampung-id-xu55kqr","url":"https://github.com/jekipedia/wartakampung-id-xu55kqr"} live={"title":"wartakampung-id-xu55kqr","url":"https://jekipedia.github.io/wartakampung-id-xu55kqr/"} cms=yes
+2026-12-19T08:16:19.006Z LOG [testBuild] admin=https://script.google.com/macros/s/AKfycbwUJFI_grREuaVCwSopjGmiV7uTLXFt6P19SQF4wOYvEsZvRkamMZWB8SoDfx4PSSUf/exec?section=settings&key=CMSKn0vlopvPWKM6eLO7JksZh2P24wE9FG-v
